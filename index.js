@@ -18,7 +18,7 @@ function addToCart(id) {
     const item = laptops.find(l => l.id === id);
 
     if (item) {
-        cart.push(item); // ✅ ADD THIS LINE
+        cart.push(item); // ✅ ADD THIS LINEi
         updateCartUI();
         alert(`${item.brand} added to cart!`);
     }
